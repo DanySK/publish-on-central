@@ -1,3 +1,15 @@
+## [9.3.4](https://github.com/DanySK/publish-on-central/compare/9.3.3...9.3.4) (2026-12-02)
+
+### Dependency updates
+
+* **core-deps:** update gradle to v9.9.3 ([#1855](https://github.com/DanySK/publish-on-central/issues/1855)) ([2ffd16d](https://github.com/DanySK/publish-on-central/commit/2ffd16da5d6861cd5cdc707fa99d6b425c2dcb7d))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.160 ([#1854](https://github.com/DanySK/publish-on-central/issues/1854)) ([a0b177d](https://github.com/DanySK/publish-on-central/commit/a0b177daf68bbea1ae6ea971232537b21bc2d0ee))
+* **deps:** update plugin publishoncentral to v9.3.3 ([#1853](https://github.com/DanySK/publish-on-central/issues/1853)) ([2c764f9](https://github.com/DanySK/publish-on-central/commit/2c764f9a22d9033c3c136801654699462f933a0c))
+
+### Build and continuous integration
+
+* **deps:** update actions/setup-node action to v7.2.0 ([#1856](https://github.com/DanySK/publish-on-central/issues/1856)) ([58ad9eb](https://github.com/DanySK/publish-on-central/commit/58ad9ebf37fa1ff7a4366971bfd9bc465e517b7f))
+
 ## [9.3.3](https://github.com/DanySK/publish-on-central/compare/9.3.2...9.3.3) (2026-11-20)
 
 ### Dependency updates
