@@ -1,3 +1,15 @@
+## [9.3.5](https://github.com/DanySK/publish-on-central/compare/9.3.4...9.3.5) (2026-12-09)
+
+### Dependency updates
+
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.161 ([#1863](https://github.com/DanySK/publish-on-central/issues/1863)) ([1d25256](https://github.com/DanySK/publish-on-central/commit/1d252568e9995ac40f89fc021a1a55ae0e0a4fc4))
+* **deps:** update node.js to 26.14 ([#1862](https://github.com/DanySK/publish-on-central/issues/1862)) ([c65a361](https://github.com/DanySK/publish-on-central/commit/c65a3618cbb85567f26f10199e54919acecfe4db))
+* **deps:** update plugin publishoncentral to v9.3.4 ([#1859](https://github.com/DanySK/publish-on-central/issues/1859)) ([2109b9a](https://github.com/DanySK/publish-on-central/commit/2109b9a5feaf75d5e38823b05299d5f19ad7f435))
+
+### Documentation
+
+* **deps:** update dokka to v2.3.1 ([#1866](https://github.com/DanySK/publish-on-central/issues/1866)) ([fe1bbbd](https://github.com/DanySK/publish-on-central/commit/fe1bbbd0eb3bc2dd1cc006348431b01f410b9c6f))
+
 ## [9.3.4](https://github.com/DanySK/publish-on-central/compare/9.3.3...9.3.4) (2026-12-02)
 
 ### Dependency updates
