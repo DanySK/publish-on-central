@@ -1,3 +1,13 @@
+## [9.3.6](https://github.com/DanySK/publish-on-central/compare/9.3.5...9.3.6) (2026-12-10)
+
+### Dependency updates
+
+* **core-deps:** update gradle to v9.9.4 ([#1869](https://github.com/DanySK/publish-on-central/issues/1869)) ([6456839](https://github.com/DanySK/publish-on-central/commit/6456839f9520b5c157b2f824fb4d0fd09b3136b6))
+* **deps:** update node.js to 26.15 ([#1868](https://github.com/DanySK/publish-on-central/issues/1868)) ([0df7743](https://github.com/DanySK/publish-on-central/commit/0df7743cb134175afbdc07df667047abeb362134))
+* **deps:** update plugin com.gradle.develocity to v4.6.2 ([#1864](https://github.com/DanySK/publish-on-central/issues/1864)) ([f575c67](https://github.com/DanySK/publish-on-central/commit/f575c67ac4eaf3973a78e32378870a1859b3c38d))
+* **deps:** update plugin multijvmtesting to v4.5.15 ([#1865](https://github.com/DanySK/publish-on-central/issues/1865)) ([2d8aabf](https://github.com/DanySK/publish-on-central/commit/2d8aabf135e5de1844ad8e4f3c6211255f245fad))
+* **deps:** update plugin publishoncentral to v9.3.5 ([#1867](https://github.com/DanySK/publish-on-central/issues/1867)) ([46a90af](https://github.com/DanySK/publish-on-central/commit/46a90af63fbf27f312e2addfc16be30dcb0c7447))
+
 ## [9.3.5](https://github.com/DanySK/publish-on-central/compare/9.3.4...9.3.5) (2026-12-09)
 
 ### Dependency updates
