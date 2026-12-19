@@ -1,3 +1,13 @@
+## [9.4.0](https://github.com/DanySK/publish-on-central/compare/9.3.6...9.4.0) (2026-12-19)
+
+### Dependency updates
+
+* **api-deps:** update dependency org.danilopianini:maven-central-portal-kotlin-api-jvm to v4.11.0 ([#1875](https://github.com/DanySK/publish-on-central/issues/1875)) ([668ba03](https://github.com/DanySK/publish-on-central/commit/668ba03086ec1533ec20eb3f526f686946a43576))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.162 ([#1872](https://github.com/DanySK/publish-on-central/issues/1872)) ([37043ca](https://github.com/DanySK/publish-on-central/commit/37043caa9d24b437906c0e431427ca4847525561))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.163 ([#1873](https://github.com/DanySK/publish-on-central/issues/1873)) ([4cf2043](https://github.com/DanySK/publish-on-central/commit/4cf20432cb65ffcc072a55fa530a05a759c13506))
+* **deps:** update plugin multijvmtesting to v4.5.16 ([#1870](https://github.com/DanySK/publish-on-central/issues/1870)) ([dd3735d](https://github.com/DanySK/publish-on-central/commit/dd3735d623c3a7747fbd53784548bacd3eb75002))
+* **deps:** update plugin publishoncentral to v9.3.6 ([#1871](https://github.com/DanySK/publish-on-central/issues/1871)) ([0c3959c](https://github.com/DanySK/publish-on-central/commit/0c3959c7ef84cf2572f9de8e669587e1b506a5ea))
+
 ## [9.3.6](https://github.com/DanySK/publish-on-central/compare/9.3.5...9.3.6) (2026-12-10)
 
 ### Dependency updates
