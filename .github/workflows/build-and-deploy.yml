@@ -24,7 +24,7 @@ jobs:
           deploy-command: |
             mkdir -p build
             rsync -av --exclude build/ --exclude '.*' ./ build/self/
-            ./gradlew --include-build=build/self publishAllPublicationsToProjectLocalRepository zipMavenCentralPortalPublication validateMavenCentralPortalPublication releaseMavenCentralPortalPublication
+            ./gradlew --include-build=build/self publishAllPublicationsToProjectLocalRepository zipMavenCentralPortalPublication validateMavenCentralPortalPublication dropMavenCentralPortalPublication
           should-run-codecov: ${{ runner.os == 'Linux' }}
           codecov-token: ${{ secrets.CODECOV_TOKEN }}
           should-deploy: ${{ runner.os == 'Linux' && steps.secrets.outputs.has-secrets == 'true' }}
